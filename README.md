@@ -114,6 +114,8 @@ I'm a 24-year-old computer science engineer based in Tunisia. I build data and A
 ![English](https://img.shields.io/badge/English-C1-1a1b27?style=for-the-badge)
 ![French](https://img.shields.io/badge/French-B2-1a1b27?style=for-the-badge)
 
+<img width="100%" src="https://raw.githubusercontent.com/Adem-Belguith/Adem-Belguith/output/github-snake-dark.svg" />
+
 ## 📫 Let's Connect
 
 <div align="center">
