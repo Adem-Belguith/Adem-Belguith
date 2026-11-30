@@ -1,60 +1,127 @@
-<h1 align="center">Hi there 👋, I'm Adem Belguith</h1>
+<!-- HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Adem%20Belguith&fontSize=62&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20Engineer%20%7C%20Software%2C%20Data%20%26%20AI&descAlignY=58&descSize=18" />
 
-<p align="center">
-  <b>Computer Science Engineer | Software, Data & AI</b><br>
-  📍 Tunis, Tunisia
-</p>
+<div align="center">
 
-![Banner](https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif)
+<a href="https://github.com/Adem-Belguith">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Data+%26+AI+Consultant+%40+EY+Tunisia;Building+end-to-end+ML+platforms;Airflow+%E2%80%A2+PostgreSQL+%E2%80%A2+FastAPI+%E2%80%A2+Next.js;Turning+raw+data+into+decisions" alt="Typing animation" />
+</a>
 
-# 💫 About Me
+<br><br>
 
-I'm a 24-year-old computer science engineer (ESPRIT, class of 2026) based in Tunisia. I build data and AI systems end to end: from ETL pipelines and warehouses to ML models, APIs, and web interfaces.
+![Location](https://img.shields.io/badge/📍_Tunis,_Tunisia-1a1b27?style=for-the-badge)
+![Role](https://img.shields.io/badge/💼_Data_%26_AI_Consultant-1a1b27?style=for-the-badge)
+![ESPRIT](https://img.shields.io/badge/🎓_ESPRIT_'26-1a1b27?style=for-the-badge)
+![Open to work](https://img.shields.io/badge/🟢_Open_to_opportunities-1a1b27?style=for-the-badge)
 
-- 🏢 Data & AI Consultant at **EY Tunisia**, where I delivered a social media analytics and AI platform unifying 5 platforms and 2M+ posts, cutting weekly reporting from 12 hours to under 1 hour
-- 🤖 I deploy ML use cases (forecasting, anomaly detection, recommendations) with LightGBM, XGBoost, Prophet, MAPIE, and SHAP, tracked with MLflow and served via FastAPI
-- 🔎 I also work on NLP and LLMs: Graph-RAG, semantic search, and text-to-SQL assistants
-- 🎓 Certified: Claude Code in Action (Anthropic), Fundamentals of Deep Learning (NVIDIA), CCNAv7 (Cisco), AWS Cloud Foundations
-- 🎧 Outside of code: music, movies and series, and gaming 🎮
+</div>
 
-# 🚀 Featured Projects
+---
 
-| Project | What it does |
-|---|---|
-| [**Express FM Social Intelligence**](https://github.com/Adem-Belguith/PFE_Social_Media_BI_Project) | End-to-end social media BI platform: Airflow + PostgreSQL ETL, Power BI, 4 ML use cases (9% MAPE on engagement forecasts), FastAPI, Next.js, and an agentic text-to-SQL assistant |
-| **AgriNovaIQ** | Environmental data centralization: OCR on 3,000+ documents (94% accuracy), ETL, Power BI, and ML forecasting with R² of 0.91 |
-| **DeepEmotion** | Multimodal emotion recognition fusing face and audio, reaching 87% accuracy across 7 emotions |
-| **LegisSearch** | Graph-RAG semantic search over 5,000+ legal articles with BERT and FAISS, Recall@5 of 88% |
+## 💫 About Me
 
-# 💻 Tech Stack
+I'm a 24-year-old computer science engineer based in Tunisia. I build data and AI systems end to end: from ETL pipelines and warehouses to ML models, APIs, and web interfaces.
 
-**Languages**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+- 🏢 **Data & AI Consultant at EY Tunisia**: delivered a social media analytics and AI platform unifying **5 platforms and 2M+ posts**, cutting weekly reporting from **12 hours to under 1 hour**
+- 🤖 Deploying ML use cases (forecasting, anomaly detection, recommendations) with LightGBM, XGBoost, Prophet, MAPIE, and SHAP, tracked with MLflow and served via FastAPI
+- 🔎 Working on NLP and LLMs: Graph-RAG, semantic search, text-to-SQL assistants
+- 🎓 Certified: Claude Code in Action (Anthropic) • Fundamentals of Deep Learning (NVIDIA) • CCNAv7 (Cisco) • AWS Cloud Foundations
+- 🎧 Outside of code: music, movies and series, gaming 🎮
 
-**Data & ML**
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![MLflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
+---
 
-**Web & Backend**
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## 🚀 Featured Projects
 
-**DevOps & Automation**
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/Adem-Belguith/PFE_Social_Media_BI_Project">Express FM Social Intelligence</a></h3>
+      End-to-end social media BI platform: Airflow + PostgreSQL ETL, Power BI, 4 ML use cases (<b>9% MAPE</b>), FastAPI, Next.js, and an agentic text-to-SQL assistant.<br><br>
+      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 AgriNovaIQ</h3>
+      Environmental data centralization: OCR on 3,000+ documents (<b>94% accuracy</b>), ETL, Power BI, and ML forecasting with <b>R² of 0.91</b>.<br><br>
+      <img src="https://img.shields.io/badge/Tesseract-OCR-5C6BC0?style=flat-square" />
+      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎭 DeepEmotion</h3>
+      Multimodal emotion recognition fusing face and audio, reaching <b>87% accuracy</b> across 7 emotions (+9 points over the best single-modality model).<br><br>
+      <img src="https://img.shields.io/badge/CNN-LSTM-FF6F00?style=flat-square" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/EfficientNet-4285F4?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚖️ LegisSearch</h3>
+      Graph-RAG semantic search over 5,000+ legal articles with BERT and FAISS, <b>Recall@5 of 88%</b> and sub-second retrieval.<br><br>
+      <img src="https://img.shields.io/badge/BERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
+      <img src="https://img.shields.io/badge/Graph--RAG-7AA2F7?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
-# 🌍 Languages
-Arabic (native) • English (C1) • French (B2)
+---
 
-# 📊 GitHub Stats
+## 💻 Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adem-Belguith&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adem-Belguith&theme=tokyonight&layout=compact" height="165" />
-</p>
+<div align="center">
 
-![Streak](https://streak-stats.demolab.com/?user=Adem-Belguith&theme=tokyonight)
+**Languages & Frameworks**<br>
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,cpp,php,fastapi,nextjs,react,nodejs,spring,angular,tailwind&theme=dark" />
 
-# 📫 Let's Connect
+**Data, ML & DevOps**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sklearn,pytorch,tensorflow,docker,kubernetes,git,github,githubactions&theme=dark" />
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adem-belguith)
+<br>
+
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Adem-Belguith&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=1a1b27" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adem-Belguith&theme=tokyonight&hide_border=true&layout=compact&bg_color=1a1b27" />
+
+<img src="https://streak-stats.demolab.com/?user=Adem-Belguith&theme=tokyonight&hide_border=true&background=1a1b27" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adem-Belguith&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=ffffff" />
+
+</div>
+
+---
+
+## 🌍 Languages
+
+![Arabic](https://img.shields.io/badge/Arabic-Native-1a1b27?style=for-the-badge)
+![English](https://img.shields.io/badge/English-C1-1a1b27?style=for-the-badge)
+![French](https://img.shields.io/badge/French-B2-1a1b27?style=for-the-badge)
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adem-belguith)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adem.belguith@esprit.tn)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+<!-- FOOTER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
