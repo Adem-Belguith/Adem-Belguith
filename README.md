@@ -1,126 +1,82 @@
-<img width="100%" src="./assets/header.svg" alt="Adem Belguith - Computer Science Engineer | Software, Data & AI" />
+<a href="https://adem-belguith.github.io/"><img width="100%" src="./assets/cover.svg" alt="Adem Belguith. Data &amp; AI systems, built to leave the notebook. Computer science engineer, most recently Data &amp; AI Consultant at EY, Tunis." /></a>
 
-<div align="center">
-
-![Location](https://img.shields.io/badge/📍_Tunis,_Tunisia-1a1b27?style=for-the-badge)
-![Role](https://img.shields.io/badge/💼_Data_%26_AI_Consultant-1a1b27?style=for-the-badge)
-![ESPRIT](https://img.shields.io/badge/🎓_ESPRIT_2026-1a1b27?style=for-the-badge)
-![Open to work](https://img.shields.io/badge/🟢_Open_to_opportunities-1a1b27?style=for-the-badge)
-
-</div>
-
----
-
-## 💫 About Me
-
-I'm a 24-year-old computer science engineer based in Tunisia. I build data and AI systems end to end: from ETL pipelines and warehouses to ML models, APIs, and web interfaces.
-
-- 🏢 **Data & AI Consultant at EY Tunisia**: delivered a social media analytics and AI platform unifying **5 platforms and 2M+ posts**, cutting weekly reporting from **12 hours to under 1 hour**
-- 🤖 Deploying ML use cases (forecasting, anomaly detection, recommendations) with LightGBM, XGBoost, Prophet, MAPIE, and SHAP, tracked with MLflow and served via FastAPI
-- 🔎 Working on NLP and LLMs: Graph-RAG, semantic search, text-to-SQL assistants
-- 🎓 Certified: Claude Code in Action (Anthropic) • Fundamentals of Deep Learning (NVIDIA) • CCNAv7 (Cisco) • AWS Cloud Foundations
-- 🎧 Outside of code: music, movies and series, gaming 🎮
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/Adem-Belguith/PFE_Social_Media_BI_Project">Express FM Social Intelligence</a></h3>
-      End-to-end social media BI platform: Airflow + PostgreSQL ETL, Power BI, 4 ML use cases (<b>9% MAPE</b>), FastAPI, Next.js, and an agentic text-to-SQL assistant.<br><br>
-      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌱 AgriNovaIQ</h3>
-      Environmental data centralization: OCR on 3,000+ documents (<b>94% accuracy</b>), ETL, Power BI, and ML forecasting with <b>R² of 0.91</b>.<br><br>
-      <img src="https://img.shields.io/badge/Tesseract-OCR-5C6BC0?style=flat-square" />
-      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" />
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎭 DeepEmotion</h3>
-      Multimodal emotion recognition fusing face and audio, reaching <b>87% accuracy</b> across 7 emotions (+9 points over the best single-modality model).<br><br>
-      <img src="https://img.shields.io/badge/CNN-LSTM-FF6F00?style=flat-square" />
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/EfficientNet-4285F4?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚖️ LegisSearch</h3>
-      Graph-RAG semantic search over 5,000+ legal articles with BERT and FAISS, <b>Recall@5 of 88%</b> and sub-second retrieval.<br><br>
-      <img src="https://img.shields.io/badge/BERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
-      <img src="https://img.shields.io/badge/Graph--RAG-7AA2F7?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**<br>
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,cpp,php,fastapi,nextjs,react,nodejs,spring,angular,tailwind&theme=dark" />
-
-**Data, ML & DevOps**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sklearn,pytorch,tensorflow,docker,kubernetes,git,github,githubactions&theme=dark" />
+**[View the full portfolio →](https://adem-belguith.github.io/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/adem-belguith) &nbsp;·&nbsp; [Email](mailto:adem.belguith@esprit.tn) &nbsp;·&nbsp; [CV (PDF)](https://adem-belguith.github.io/documents/Adem_Belguith_CV.pdf)
 
 <br>
 
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+<img width="100%" src="./assets/principles.svg" alt="Sheet A-101, principles: A model nobody uses is just a hobby." />
 
-</div>
+I'm a computer science engineer in data science and AI, and I judge my work by one question: *did someone make a better decision because of it?*
 
----
+I like the unglamorous parts, like cleaning data and monitoring what I deployed, because that's where most projects quietly fail.
 
-## 📊 GitHub Analytics
+> **I'd rather ship a simple model people trust than a clever one that dies in a notebook.**
 
-<div align="center">
+<br>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Adem-Belguith&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adem-Belguith&theme=tokyonight&hide_border=true&layout=compact" />
+<img width="100%" src="./assets/sheet-record.svg" alt="Sheet A-201: production record" />
 
-<img src="https://streak-stats.demolab.com/?user=Adem-Belguith&theme=tokyonight&hide_border=true" />
+### Data & AI Consultant · EY, Tunis
+`FEB 2026 — AUG 2026`
 
-</div>
+An end-to-end social media analytics and AI platform: five platforms and more than two million posts brought into one automated workflow, from ingestion through to dashboards and a web interface.
 
-<!--
-SNAKE (optional): first add .github/workflows/snake.yml, run it once from the
-Actions tab, then delete this comment wrapper so the image below shows.
+<img width="100%" src="./assets/architecture.svg" alt="Architecture of the platform: sources, ingest, quality, warehouse, models and serve, used through Power BI dashboards, a Next.js web app and n8n automation with Gemini; orchestrated by Airflow and monitored throughout." />
 
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Adem-Belguith/Adem-Belguith/output/github-snake-dark.svg" />
-</div>
--->
+| Ref | Measure | Value |
+|:--|:--|--:|
+| O1 | Weekly reporting time | **12h → <1h** |
+| O2 | Posts unified from 5 platforms | **2M+** |
+| O3 | MAPE on engagement forecasts | **9%** |
+| O4 | Model serving via FastAPI | **<200ms** |
+| O5 | Saved per week by automation *(team estimate)* | **~15h** |
 
----
+**Earlier:** NLP & CRM Data Analyst at EY (Jun–Jul 2025): a CRM pipeline over 50K+ records and an LLM assistant answering business questions in seconds · Web Developer at VARJAK (Jul–Aug 2024): a React app with 10+ pages and 6 REST integrations, 35% faster load time.
 
-## 🌍 Languages
+<br>
 
-![Arabic](https://img.shields.io/badge/Arabic-Native-1a1b27?style=for-the-badge)
-![English](https://img.shields.io/badge/English-C1-1a1b27?style=for-the-badge)
-![French](https://img.shields.io/badge/French-B2-1a1b27?style=for-the-badge)
+<img width="100%" src="./assets/sheet-systems.svg" alt="Sheets A-301 to A-303: selected systems" />
 
-## 📫 Let's Connect
+<img width="100%" src="./assets/plate-agrinovaiq.svg" alt="A-301 AgriNovaIQ: 70% less manual data entry, 94% OCR accuracy, R² 0.91 emission forecasting, 12% potential emission savings flagged" />
 
-<div align="center">
+An agri-food company wanted to cut its CO₂ emissions, but the data was scattered across thousands of hand-entered documents. I automated capture of 3,000+ documents with Tesseract OCR into a Talend ETL pipeline, centralised it in Power BI, and combined clustering, gradient boosting, SARIMA and a ResNet18 model to find what drives emissions.
+<sub>`PYTHON · TALEND · TESSERACT · POWER BI · SCIKIT-LEARN · XGBOOST · LIGHTGBM · PYTORCH`</sub>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adem-belguith)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adem.belguith@esprit.tn)
+<img width="100%" src="./assets/plate-legissearch.svg" alt="A-302 LegisSearch: 5,000+ legal articles indexed, 88% Recall@5, under 1 second retrieval" />
 
-</div>
+Finding the right law by what it means, not by the words it happens to use. 5,000+ articles embedded with BERT, linked in a similarity graph for Graph-RAG retrieval, searched with FAISS.
+<sub>`BERT · SENTENCETRANSFORMER · FAISS · GRAPH-RAG · PYTHON`</sub>
 
-<img width="100%" src="./assets/footer.svg" alt="" />
+<img width="100%" src="./assets/plate-deepemotion.svg" alt="A-303 DeepEmotion: 87% accuracy across 7 emotions, +9 points over the best single-modality model" />
+
+A face or a voice alone is an unreliable signal of emotion. Fusing both, with CNN/LSTM audio models and EfficientNetB0/MobileNetV2 vision models, beat the best single modality by 9 points.
+<sub>`CNN · LSTM · EFFICIENTNETB0 · MOBILENETV2 · TENSORFLOW · PYTORCH`</sub>
+
+<br>
+
+<img width="100%" src="./assets/sheet-toolkit.svg" alt="Sheet A-401: toolkit" />
+
+| Area | Tools |
+|:--|:--|
+| **Languages** | Python · SQL · Java · JavaScript · R · C/C++ · PHP |
+| **Machine learning** | Scikit-learn · XGBoost · LightGBM · Random Forest · Prophet · SARIMA · SHAP · MAPIE |
+| **Deep learning & LLMs** | PyTorch · TensorFlow · BERT · CNN · LSTM · Mistral · Ollama · Google Gemini |
+| **NLP & search** | SentenceTransformer · FAISS · Graph-RAG · spaCy · NLTK |
+| **Data engineering** | Airflow · PostgreSQL · MongoDB · Spark · Hive · HDFS · Talend · SSIS |
+| **MLOps & DevOps** | Docker · Kubernetes · MLflow · CI/CD · Git · n8n |
+| **BI, ERP & CRM** | Power BI · Dynamics 365 · Dataverse · SAP · Odoo |
+| **Web & APIs** | FastAPI · Next.js · React · Node.js · Angular · Spring Boot · .NET |
+
+<br>
+
+<img width="100%" src="./assets/sheet-training.svg" alt="Sheet A-501: qualifications" />
+
+**Engineering degree in computer science**, Data Science & AI track · ESPRIT, Tunis · 2021 — 2026
+**Certifications:** Claude Code in Action (Anthropic) · Fundamentals of Deep Learning (NVIDIA) · CCNAv7 (Cisco) · Cloud Foundations (AWS Academy) · Hashgraph Developer
+**Languages:** Arabic (native) · English (C1) · French (B2)
+
+<br>
+
+<a href="https://adem-belguith.github.io/#deploy"><img width="100%" src="./assets/handover.svg" alt="If you want it finished and not just demoed, we'll get along." /></a>
+
+**[adem-belguith.github.io](https://adem-belguith.github.io/)** &nbsp;·&nbsp; [linkedin.com/in/adem-belguith](https://www.linkedin.com/in/adem-belguith) &nbsp;·&nbsp; [adem.belguith@esprit.tn](mailto:adem.belguith@esprit.tn)
