@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="1000" height="56" role="img" aria-label="SHEET A-401: TOOLKIT">
+<title>SHEET A-401: TOOLKIT</title>
+<style>@font-face{font-family:PM;src:url(data:font/woff2;base64,d09GMgABAAAAAAUUAA4AAAAACogAAATBAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhxyBmAAgQQREAqLBIhLCzAAATYCJAMwBCAFgnoHIBsoCMieA+7O4EBsohMWLO9pjNIOigiK/X5798WbQITokWpaNbmESOVXLEQLkdQZUnxWv9/25H25wy0zTCcFsYRXWtYUrNECJXE8nv6l9cuMTEAKJk2XDioGfVjsfwB7un8/p7bA6qcqkS379nwvVv2f4mvZIUrkgd35nZ+c0ckUs9rOT05XTxi2iFtyVtc4fOerC9AGkAhxhEBThxdsqVhGgYgChYAATSPFuCvqTic9OzWH9G1Nl1bvRlK+Op+2trWA033Xlk5gAwIQCKsQIKIS5CikIrofkZGVo7nAJgAfctCWAWxCMPYhM5JEYvaQBhZkCELpSdcX5AR2AIEpY/+3oBxUrgbsA4As8xPACC5I0A1dXETxnK8+zA5XYiBKnER5ipBklChMIczKY6lSUonm83KP3HHLAXvttssO22wJkwTiFF/XFPAL5QFDANPAKIhPgJwCAOXXJaUIk0S8tUvPo17OJMO5qOJig0Yihypv5aqjTM7dO0Z2hihUhVc0Ij2OhywywHNqcyw4Z8XVnGajRkBWds0WWPucwfVlSOUa3wyuJQgbeB3ho68iGHClQTf6/OHrWCR87dA5NOrMgSsAT1cPnsVRWCYYosoQi5jRl22BSwjxZtS1fO3Bq/jo6xzX6Y7t4NvUcAdqyFOtu4ZG7VgfcJGmj7qwMeJr4qFglIfv42U0bihUOLNL5YhF+ktIMKNWqYXV+OiVHFhxa8xEw+C6bGToNAiz7XBtjVmiEwYBAQFshm8TYAMKG5lR04iZjo+e2j7FgGOTaGa3+AXCGjGI7ATZpGZnB4blJP8w/djXjGau7my7oLhaXKM6C+zvOpJ9rSAVX1gSNmfaZVG7qES7RNcGqMV1iesKNjSB1XZd1wczPM1cQ+ez341fgn6/bKEH83dISYho5RpiMwyeQ3W057Aa94FcA+tRWqdyxl45peETDHZUUqdEO9owIdyxohM7JdlR7xDWUbv+1RgbqmjGqBVujKpcGda2vDhpSVxi3JKkFQBjrcruhcaDg9i4HJmyKCdhRgkutwotDJjk5Vfdt6aJ6pTiv+ioOiavRJqRGTOKtJJYhRYFLPT2r+nXAvRjB9XxkgwmgZ3ZKfUab3OpblhTmflEDTZ85Djfk1ogyjZ/7toNUnvanpZuICanYwUbk2FPAlY7uTitDqjuG+j1EwnC9Yt5O9YM7thBQq9nvSTqWa83liLLyPKz1qt5cOFT/hREnBZls1qNA0W1SqOdLIwLehiRFfEwyLAPrLTfi8T2sf+fhD1zKp/pI3s3pRR6a+M/KP5ZnDH2suZ+TGxMblb7Km7HSoioHIwljn32jQECpG/Ju/XLqmwzv9ZT+QH+Mrn/A/8TvXb++/NvEY/gVQFoYEDAHzOWeytEf7YBTPJykQsg+GKpUGg9pGJFcRcgVRJ/s2EFrIIl5apAgKH4AeEaCA4VKHGyZtUy5RQIHRMTaVljYjkPkxgzmdRQpimoCYZIf3qwLp+cSjOjHuTatGoTRcPIrKtmNTrRMeqks4ZV3YR40RJ2ixASIYSNcG0ayZCtyDjlMm30VFBgnL1dT500MLPoghAvVpwUBLgNoJN8KBohT7NmhI0DnQmMtdgI3QD1G62MC1BMJhASAA==) format("woff2");font-style:normal;font-weight:100 900}
+.fH{font-family:PH,"Helvetica Neue",Arial,sans-serif}
+.fN{font-family:PN,Georgia,serif;font-style:italic}
+.fM{font-family:PM,ui-monospace,Consolas,monospace;letter-spacing:.08em}
+.display{font-weight:600;letter-spacing:-.055em}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.16,1,.3,1) both}
+.march{animation:march 1.4s linear infinite}
+.rise{animation:rise 1.1s cubic-bezier(.16,1,.3,1) both}
+.packet{animation:packet 4.2s cubic-bezier(.45,0,.55,1) infinite;opacity:0}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes march{to{stroke-dashoffset:-12}}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+@keyframes packet{0%{transform:translateY(0);opacity:0}12%{opacity:1}85%{opacity:1}100%{transform:translateY(var(--rise));opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.packet{display:none}}</style>
+<rect width="1000" height="56" fill="#141311"/>
+<path d="M116.66666666666667 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M193.33333333333334 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M270 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M346.6666666666667 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M423.3333333333333 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M500 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M576.6666666666666 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M653.3333333333334 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M730 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M806.6666666666666 0V56" stroke="#ece7dc" stroke-opacity=".045"/><path d="M883.3333333333334 0V56" stroke="#ece7dc" stroke-opacity=".045"/>
+<path d="M40 10H960" stroke="#ece7dc" stroke-opacity=".6"/>
+<text x="40" y="40" font-size="12.5" class="fM" fill="#e3a548">SHEET A-401</text>
+<text x="240" y="40" font-size="12.5" class="fM" fill="#ece7dc">TOOLKIT</text>
+<text x="960" y="40" font-size="12" class="fM" fill="#a29d92" text-anchor="end">WHAT I WORK WITH</text>
+</svg>
