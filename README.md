@@ -18,6 +18,8 @@
 
 <a href="https://adem-belguith.github.io/#systems"><img width="100%" src="./assets/plate-deepemotion.svg" alt="A-303 DeepEmotion, multimodal emotion recognition: 87% accuracy across 7 emotions, 9 points over the best single-modality model." /></a>
 
+<a href="https://github.com/Adem-Belguith/spotify-propensity-score"><img width="100%" src="./assets/plate-cause.svg" alt="A-304 Cause or Coincidence, causal inference on real Spotify listening data: on 50,000 real sessions, personalised playlists cause a 6.6-point rise in songs listened through (the naive comparison said 8.0), about 1 fewer skipped song per session, twice the effect with shuffle on." /></a>
+
 <a href="https://adem-belguith.github.io/#toolkit"><img width="100%" src="./assets/toolkit.svg" alt="Toolkit: Python, SQL, Java, JavaScript, R, C/C++, PHP; TensorFlow, PyTorch, Scikit-learn, XGBoost, LightGBM, Prophet, SHAP, MAPIE; BERT, CNN, LSTM, Mistral, Ollama, Google Gemini; SentenceTransformer, FAISS, Graph-RAG; Spark, PostgreSQL, Airflow, Talend; Docker, Kubernetes, MLflow, n8n; Power BI, Dynamics 365; FastAPI, Next.js, React." /></a>
 
 <a href="https://adem-belguith.github.io/#training"><img width="100%" src="./assets/qualifications.svg" alt="Qualifications: engineering degree in computer science, Data Science &amp; AI track, ESPRIT Tunis, 2021 to 2026. Certifications: Claude Code in Action (Anthropic), Fundamentals of Deep Learning (NVIDIA), CCNAv7 (Cisco), Cloud Foundations (AWS Academy), Hashgraph Developer. Languages: Arabic native, English C1, French B2." /></a>
