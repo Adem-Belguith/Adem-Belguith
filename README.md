@@ -12,7 +12,7 @@
 
 <a href="https://adem-belguith.github.io/#production"><img width="100%" src="./assets/earlier.svg" alt="Earlier roles: NLP &amp; CRM Data Analyst at EY (Jun–Jul 2025), a CRM pipeline over 50K+ records and an LLM assistant answering business questions in seconds; Web Developer at VARJAK (Jul–Aug 2024), a React app with 10+ pages and 6 REST API integrations, 35% faster load time." /></a>
 
-<a href="https://adem-belguith.github.io/#systems"><img width="100%" src="./assets/plate-agrinovaiq.svg" alt="Selected systems. A-301 AgriNovaIQ, environmental data centralisation and optimisation: 70% less manual data entry, 94% OCR accuracy, R² 0.91 emission forecasting, 12% potential emission savings flagged." /></a>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7330622088484958208/"><img width="100%" src="./assets/plate-agrinovaiq.svg" alt="Selected systems. A-301 AgriNovaIQ, environmental data centralisation and optimisation: 70% less manual data entry, 94% OCR accuracy, R² 0.91 emission forecasting, 12% potential emission savings flagged." /></a>
 
 <a href="https://adem-belguith.github.io/#systems"><img width="100%" src="./assets/plate-legissearch.svg" alt="A-302 LegisSearch, semantic search for legislative documents: 5,000+ legal articles indexed, 88% Recall@5, under 1 second retrieval." /></a>
 
